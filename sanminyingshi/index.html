@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三民影视在线观看_三民影视网站_三民影视高清电影</title>
+<meta name="description" content="三民影视在线观看提供三民影视网站在线播放入口，汇集三民影视高清电影、热播剧集与观影指南，片单更新及时，检索便捷，满足日常观影需求。">
+<meta name="keywords" content="三民影视在线观看,三民影视网站,三民影视高清电影">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.sanminyingshi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "三民影视在线观看",
+  "url": "https://www.sanminyingshi.example/",
+  "description": "三民影视在线观看品牌官方网站，提供三民影视网站在线观看指引、高清电影片单与剧集推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "三民影视",
+    "url": "https://www.sanminyingshi.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.sanminyingshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f4b7c;
+  --accent:#e0703c;
+  --accent-soft:#f6d8c8;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --ink:#1e2430;
+  --muted:#5b6675;
+  --line:#dde3ee;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,42,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,74,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;
+  color:#fff;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover,.logo:focus{color:#fff;text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.55rem .85rem;color:#dfe6f5;border-radius:10px;
+  font-size:.95rem;transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.main-nav a.active{background:var(--accent);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(15,25,46,.94) 0%,rgba(27,42,74,.86) 45%,rgba(47,75,124,.72) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.6rem,5vw,4.4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffb08a}
+.hero p{color:#dde4f2;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,112,60,.36)}
+.btn-primary:hover,.btn-primary:focus{background:#f08048;color:#fff;text-decoration:none;transform:translateY(-3px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand);text-decoration:none;transform:translateY(-3px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#ffb08a;letter-spacing:.05em}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem .9rem;margin:0;font-size:.93rem}
+.hero-card dt{color:#b9c6e2}
+.hero-card dd{margin:0;color:#fff;font-weight:600}
+
+/* stats strip */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats ul{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  list-style:none;margin:0;padding:1.4rem 0;
+}
+.stats li{text-align:center}
+.stats strong{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand)}
+.stats span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.3rem,2.5vw,1.85rem);margin:0 0 .6rem;color:var(--brand)}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--accent);margin-top:.6rem}
+.section-head p{color:var(--muted);margin:.4rem 0 0}
+.subhead{font-size:1.06rem;color:var(--brand-2);margin:2rem 0 .9rem}
+
+/* search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{display:flex;flex:1 1 260px;max-width:420px;gap:.5rem}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,75,124,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);cursor:pointer;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d2e6}
+.card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#dde3ee}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,42,74,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand);line-height:1.4}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.36rem .8rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a8461a;font-weight:600}
+.mini-btn.is-saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.15rem;font-weight:700;margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.feature p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));list-style:none;padding:0;margin:0}
+.steps li{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem 1.3rem 1.3rem;counter-increment:step;
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;background:var(--accent);color:#fff;
+  font-size:.82rem;font-weight:700;padding:.18rem .6rem;border-radius:8px;letter-spacing:.06em;
+}
+.steps h3{margin:.6rem 0 .45rem;font-size:1.02rem;color:var(--brand)}
+.steps p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* news / article list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-item time{font-size:.82rem;color:var(--accent);font-weight:600;letter-spacing:.03em}
+.news-item h3{margin:.5rem 0 .6rem;font-size:1.03rem;color:var(--brand);line-height:1.45}
+.news-item p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.news-item .link{margin-top:auto;font-size:.9rem;font-weight:600;background:none;border:none;color:var(--brand-2);cursor:pointer;padding:0;text-align:left}
+.news-item .link:hover{color:var(--accent);text-decoration:underline}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:860px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.25rem;font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.cta p{margin:0;color:#d5dff2}
+.cta .btn-primary{white-space:nowrap}
+
+/* footer */
+.site-footer{background:#141f36;color:#b9c6e2;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#9fb0cf}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer ul a{color:#b9c6e2;font-size:.9rem}
+.site-footer ul a:hover,.site-footer ul a:focus{color:#ffb08a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.83rem;color:#8496b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(16px,4vw,32px);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;line-height:1;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#141f36;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,25,46,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:620px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand)}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal-close{
+  margin-top:1rem;padding:.55rem 1.2rem;border-radius:999px;border:none;
+  background:var(--brand);color:#fff;cursor:pointer;font-size:.92rem;
+}
+.modal-close:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .header-inner{flex-wrap:wrap}
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .stats ul{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.4rem 0 .8rem;gap:.15rem}
+  .main-nav a{padding:.7rem .9rem}
+  .stats ul{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:420px){
+  .stats ul{grid-template-columns:1fr 1fr}
+  .logo{font-size:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="三民影视在线观看首页">三民<span>影视</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films" class="active">热播片单</a></li>
+        <li><a href="#features">平台特性</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>三民影视在线观看：<em>高清片源</em>，一站式观影出口</h1>
+        <p>三民影视在线观看聚合电影、剧集、纪录片与动画等多元内容，采用清晰分区的片单结构与多维度检索方式，帮助观众快速找到想看的作品。三民影视网站坚持每日更新、片单透明、播放路径简洁，三民影视高清电影资源持续归档，让每一次打开页面都有新片可看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看热播片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指引</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>平台速览</h2>
+        <dl>
+          <dt>内容类型</dt><dd>电影 / 剧集 / 纪录片</dd>
+          <dt>画质等级</dt><dd>1080P 高清为主</dd>
+          <dt>更新节奏</dt><dd>每日片单维护</dd>
+          <dt>检索方式</dt><dd>关键词 + 标签筛选</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <ul>
+        <li><strong>12,600+</strong><span>入库影视条目</span></li>
+        <li><strong>28</strong><span>细分内容标签</span></li>
+        <li><strong>1080P</strong><span>主流高清画质</span></li>
+        <li><strong>7×24h</strong><span>片单巡检维护</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="films" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="films-title">热播片单与分类检索</h2>
+        <p>三民影视在线观看的片单按内容类型与热度共同编目，观众既可以用关键词直接检索片名，也可以点击标签快速切换分类。列表中的作品均为三民影视高清电影与剧集内容，支持收藏与点赞标记。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="输入片名或类型关键词，如：悬疑 / 剧情" aria-label="检索片单">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="片单标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-tag="动作" aria-pressed="false">动作</button>
+          <button class="chip" type="button" data-tag="纪录" aria-pressed="false">纪录</button>
+          <button class="chip" type="button" data-tag="家庭" aria-pressed="false">家庭</button>
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tag="悬疑" data-title="雾港来信">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=60" alt="悬疑剧《雾港来信》海报风格画面，清晨雾气笼罩的港口与灯塔" loading="lazy">
+            <span class="badge">悬疑 · 电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到七年的信件撬动港口小城的沉默，旧案线索在海雾中层层浮现，节奏克制而张力十足。</p>
+            <div class="card-meta"><span>1080P</span><span>118 分钟</span><span>剧情推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长街灯火">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=60" alt="剧情片《长街灯火》夜景画面，城市长街两侧亮起的暖色路灯" loading="lazy">
+            <span class="badge">剧情 · 电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>三户普通人家在旧城改造中的选择与坚持，用平实镜头记录平凡生活的温度与分量。</p>
+            <div class="card-meta"><span>1080P</span><span>126 分钟</span><span>现实题材</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作" data-title="疾行线">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=60" alt="动作片《疾行线》画面，夜晚高架桥上飞驰车辆的光轨" loading="lazy">
+            <span class="badge">动作 · 电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>疾行线</h3>
+            <p>跨城追缉的十二小时，动作调度干净利落，高速路段与巷道追逐交替推进，观感紧凑。</p>
+            <div class="card-meta"><span>1080P</span><span>104 分钟</span><span>都市追缉</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>173</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="山脊回声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=60" alt="纪录片《山脊回声》画面，云雾缭绕的高山山脊与晨光" loading="lazy">
+            <span class="badge">纪录 · 剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>山脊回声</h3>
+            <p>四季跟拍三位山地巡护员，用慢节奏长镜头呈现高原生态的细微变化与守护者的日常。</p>
+            <div class="card-meta"><span>1080P</span><span>6 集</span><span>自然人文</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>84</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-title="周末小馆">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=60" alt="家庭剧《周末小馆》画面，温馨餐馆里摆放的木质餐桌与餐具" loading="lazy">
+            <span class="badge">家庭 · 剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>周末小馆</h3>
+            <p>一家只在周末营业的小餐馆，每集围绕一桌客人的故事展开，情绪松弛、适合全家共赏。</p>
+            <div class="card-meta"><span>1080P</span><span>12 集</span><span>生活喜剧</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>141</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="无声证词">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=60" alt="悬疑剧《无声证词》画面，昏暗室内窗口透出的微弱光线" loading="lazy">
+            <span class="badge">悬疑 · 剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>调查组从物证细节入手重建现场，多线叙事在第八集交汇，观众需留意画面中的时空提示。</p>
+            <div class="card-meta"><span>1080P</span><span>10 集</span><span>刑侦推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 <b>205</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subhead">片单编目说明</h3>
+      <p>三民影视在线观看的片单并非简单堆叠，而是按照“题材属性 + 时长 + 画质”三条线索编目：题材标签决定横向浏览顺序，时长信息帮助观众安排观影时段，画质标识则标注片源清晰度等级。三民影视网站对每一条入库资源都会核对基础信息，三民影视高清电影专区优先收录 1080P 版本，并对画质存在波动的条目做单独标记，方便观众自行判断。</p>
+      <p>检索框支持片名与类型的模糊匹配，输入“悬疑”“家庭”等关键词即可即时过滤列表；与标签筛选叠加使用时，会取两者的交集结果。若检索无匹配项，页面会给出明确提示，避免无效点击。所有卡片均提供点赞与收藏按钮，点赞数会随点击即时变化，收藏状态可在当前浏览过程中保持，便于观众整理自己的待看清单。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="features-title">三民影视网站的四项核心特性</h2>
+        <p>围绕“找得到、看得清、选得准、用得稳”四个目标，三民影视在线观看在内容组织与使用体验上做了系统化设计。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>多维检索，快速定位</h3>
+          <p>关键词检索与标签筛选可以同时生效，观众不必逐层翻页即可锁定目标片目。三民影视高清电影条目在检索结果中保持一致的卡片结构，片名、年份与时长信息一目了然。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>画质标注，清晰可控</h3>
+          <p>每条资源在片单列表和详情区均标注画质信息，1080P、超清等标识统一口径。观众可以在进入观看前先判断清晰度是否符合预期，减少反复试播的时间开销。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>片单分区，逻辑统一</h3>
+          <p>电影、剧集、纪录片按固定分区陈列，剧集条目额外标注集数，便于连续追看。三民影视网站的内容架构保持统一命名规则，跨分区浏览时不会产生认知跳跃。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>状态留存，便于整理</h3>
+          <p>点赞与收藏提供即时状态反馈，观众可以在浏览多屏内容的过程中逐步建立自己的待看集合。三民影视在线观看的交互设计强调可见反馈，减少“点了没反应”的困惑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">三民影视在线观看指引</h2>
+        <p>从进入页面到找到想看的作品，整个过程可以拆解为四步。按照下列顺序操作，能够明显减少摸索时间，也让三民影视在线观看的体验更加顺畅。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>明确观影需求</h3>
+          <p>先想清楚这一次是想看一部完整电影，还是连续追看剧集，抑或只想轻松了解一段自然人文纪录。需求越具体，后续筛选就越省力。</p>
+        </li>
+        <li>
+          <h3>使用检索与标签</h3>
+          <p>在检索框输入片名或类型词，也可以直接点击标签按钮。两者叠加使用时取交集，能快速把候选范围收敛到十几条以内。</p>
+        </li>
+        <li>
+          <h3>核对片目信息</h3>
+          <p>查看卡片上的画质、时长与集数标注，判断是否与自己的时段安排匹配。三民影视高清电影条目通常在时长与画质上信息完整，便于决策。</p>
+        </li>
+        <li>
+          <h3>标记并进入观看</h3>
+          <p>对感兴趣的作品点击点赞或收藏，形成个人清单。确认片目后即可进入观看页面，三民影视在线观看的播放入口路径保持简短直接。</p>
+        </li>
+      </ol>
+      <h3 class="subhead">关于片源清晰度与设备适配</h3>
+      <p>三民影视在线观看对不同设备做了差异化适配：移动端优先保证纵向浏览的卡片密度与文字可读性，宽屏端则扩大封面展示比例，便于一眼识别片目。画质方面，三民影视高清电影专区以 1080P 为基准，部分早期入库资源会根据原始素材标注实际清晰度。若网络波动导致加载缓慢，建议暂停数秒等待缓冲，或先切换至较低码率版本观看，再回到高清版本，这样的处理方式比反复刷新更稳定。</p>
+      <p>三民影视网站同时建议观众在观看前关闭后台占用带宽较多的应用，尤其在追看剧集连续播放时，稳定的网络条件对画质体验影响明显。对于家庭共用设备，可以在片单中提前收藏本周计划观看的条目，把零碎时间集中起来，观影节奏会更从容。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">影视资讯与片单动态</h2>
+        <p>片单维护、内容更新与观影趋势的阶段性记录，帮助观众了解三民影视在线观看近期在内容层面的变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>悬疑片单扩容，十二部新片完成入库</h3>
+          <p>本周三民影视在线观看对悬疑分类做了集中扩充，新增十二部作品，涵盖推理、犯罪与心理悬疑三条支线。相关条目的画质标注与时长信息已同步核对完成，观众可通过标签筛选直接查看增量内容。</p>
+          <button class="link" type="button" data-modal="news1">阅读详情 →</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>三民影视网站优化检索匹配逻辑</h3>
+          <p>检索框新增类型词模糊匹配能力，输入“纪录”“家庭”等词即可命中对应题材条目。三民影视高清电影的检索结果排序也做了调整，清晰度较高的条目在同等匹配度下优先展示。</p>
+          <button class="link" type="button" data-modal="news2">阅读详情 →</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>纪录片专区上线四季生态专题</h3>
+          <p>围绕山地、湿地与海岸三类地貌，纪录片专区整理出四季生态专题片单。专题内作品统一采用慢节奏叙事，适合在周末连续观看，也可按单集独立欣赏。</p>
+          <button class="link" type="button" data-modal="news3">阅读详情 →</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>移动端片单卡片改版，浏览密度提升</h3>
+          <p>移动端窄屏下，片单卡片改为自适应双列排布，封面比例调整为更适合手机阅读的横向构图。三民影视在线观看同步优化了工具栏在窄屏下的折叠方式，检索与标签不再挤压内容区。</p>
+          <button class="link" type="button" data-modal="news4">阅读详情 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见疑问</h2>
+        <p>针对观众在使用三民影视在线观看过程中最常提出的问题，整理如下解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>三民影视在线观看的片单多久更新一次？</summary>
+          <p>片单以每日巡检、每周集中更新的节奏维护。新增条目在完成基础信息核对与画质标注后进入列表，观众可在分类标签下看到增量内容。</p>
+        </details>
+        <details>
+          <summary>检索不到想看的片名怎么办？</summary>
+          <p>建议先尝试缩短关键词，例如只输入片名的前两个字，或改用题材词检索。也可以在标签筛选与检索词的组合中切换顺序，部分条目因译名差异可能存在多种写法。</p>
+        </details>
+        <details>
+          <summary>三民影视高清电影的画质标注如何区分？</summary>
+          <p>标注以片源实际清晰度为依据，主流条目为 1080P，早期素材会根据原始版本单独说明。观众可在卡片信息区直接查看，无需进入详情页判断。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏状态会一直保留吗？</summary>
+          <p>在当前浏览过程中，点赞数与收藏状态会即时反馈并保持可见。收藏用于整理待看片单，建议在观看前对心仪条目完成标记，避免中途反复翻找。</p>
+        </details>
+        <details>
+          <summary>移动端与桌面端的内容是否一致？</summary>
+          <p>内容库完全一致，差异仅在展示方式。三民影视网站在窄屏下压缩封面比例、精简卡片留白，宽屏下则放大封面与文字层级，两者的检索逻辑与片目信息保持一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">开始你的三民影视在线观看之旅</h2>
+          <p>把喜欢的片目加入收藏，按自己的节奏安排每一次观影。三民影视网站持续更新片单，三民影视高清电影专区随时可查。</p>
+        </div>
+        <a class="btn btn-primary" href="#films">返回片单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>三民影视在线观看</h3>
+        <p>三民影视在线观看以高清片源与清晰编目为核心，覆盖电影、剧集、纪录片等内容类型，为观众提供便捷的片单检索与观看入口。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#films">热播片单</a></li>
+          <li><a href="#features">平台特性</a></li>
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#films">剧情电影</a></li>
+          <li><a href="#films">悬疑剧集</a></li>
+          <li><a href="#films">动作片单</a></li>
+          <li><a href="#films">自然纪录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#guide">清晰度说明</a></li>
+          <li><a href="#films">检索技巧</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 三民影视在线观看 · 三民影视网站</span>
+      <span>片源信息以页面标注为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">资讯详情</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 片单检索 + 标签筛选
+  var searchInput = document.getElementById('filmSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var grid = document.getElementById('filmGrid');
+  var currentTag = '全部';
+  var emptyMsg = document.createElement('p');
+  emptyMsg.className = 'empty-msg';
+  emptyMsg.textContent = '没有找到匹配的片目，请更换关键词或标签再试一次。';
+  emptyMsg.hidden = true;
+  grid.appendChild(emptyMsg);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tag.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+    if(kw.length > 0 && visible > 0){
+      // 仅静默过滤
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：' + currentTag);
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        b.textContent = String(num - 1);
+      }else{
+        btn.classList.add('is-liked');
+        b.textContent = String(num + 1);
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('is-saved')){
+        btn.classList.remove('is-saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('is-saved');
+        btn.textContent = '已收藏 ✓';
+        showToast('已加入待看清单');
+      }
+    });
+  });
+
+  // 资讯弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalContent = {
+    news1: {title:'悬疑片单扩容，十二部新片完成入库', body:'本次扩充集中在悬疑分类的三条支线：推理向作品强调线索公平，犯罪向作品侧重行动与调查的并行推进，心理悬疑则更多依赖人物状态的细腻刻画。新增条目均已完成时长、年份与画质三项目标信息核对，卡片结构与此前入库资源保持一致，方便观众在同一筛选结果中横向比较。建议在标签筛选器中先选“悬疑”，再配合检索词缩小范围。'},
+    news2: {title:'三民影视网站优化检索匹配逻辑', body:'检索逻辑调整后，类型词可以直接命中片目的题材属性，不必依赖片名中的字面匹配。同时，在匹配度相同的情况下，画质标注更高的条目会排在结果前列，减少观众为了寻找清晰版本而反复翻页的情况。三民影视在线观看的检索框保持即时过滤特性，输入过程中列表会同步刷新。'},
+    news3: {title:'纪录片专区上线四季生态专题', body:'专题以山地、湿地与海岸三类地貌为线索，每类地貌各配四季观察单元。作品采用长镜头与自然声轨为主的叙事方式，单集时长控制在四十分钟左右，适合用一整段时间连续观看。专题内的片目已按地貌分组标注，观众可直接按地貌标签筛选。'},
+    news4: {title:'移动端片单卡片改版，浏览密度提升', body:'窄屏环境下的排版调整以可读性为优先：封面上移缩小高度，文字区保留足够行距，点赞与收藏按钮下移至卡片底部形成统一基线。工具栏在窄屏下改为上下两行，检索框占满整行，标签横向滚动，避免挤压主内容区。三民影视网站的这一改动使移动端的单屏信息密度更合理。'}
+  };
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-modal');
+      var data = modalContent[key];
+      if(!data) return;
+      modalTitle.textContent = data.title;
+      modalBody.textContent = data.body;
+      modalMask.classList.add('show');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
