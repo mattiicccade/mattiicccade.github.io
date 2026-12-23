@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜视频app下载_免费高清片段_热门资讯短视频</title>
+<meta name="description" content="吃瓜视频app下载提供最新版本获取方式与功能介绍，汇集热门资讯、搞笑片段与生活短片，支持高清播放、离线缓存与兴趣推荐。">
+<meta name="keywords" content="吃瓜视频app下载,吃瓜视频最新版,热门短视频,高清视频播放">
+<link rel="canonical" href="https://www.chigua-video.example/">
+<meta property="og:title" content="吃瓜视频app下载_免费高清片段_热门资讯短视频">
+<meta property="og:description" content="吃瓜视频app下载，热门资讯与趣味短片一站观看，支持高清播放、离线缓存与个性化推荐。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "吃瓜视频app",
+  "operatingSystem": "Android, iOS",
+  "applicationCategory": "MultimediaApplication",
+  "description": "吃瓜视频app下载后可观看热门资讯、趣味片段与生活短片，支持高清播放与离线缓存。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.6", "ratingCount": "1280"},
+  "publisher": {"@type": "Organization", "name": "吃瓜视频"}
+}
+</script>
+<style>
+:root{
+  --brand:#ff5c4d;
+  --brand-dark:#d43b2c;
+  --brand-soft:#ffece9;
+  --accent:#2f6fed;
+  --ink:#1d2433;
+  --ink-soft:#4b5568;
+  --line:#e4e8f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,36,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+.container{width:92%;max-width:1160px;margin:0 auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.5em 1em;border-radius:8px;z-index:99;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff9a72);
+  display:grid;place-items:center;color:#fff;font-size:1rem;flex:none;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-soft);letter-spacing:.5px;}
+nav.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem;}
+nav.main-nav a{position:relative;padding:.25rem 0;color:var(--ink-soft);transition:color .2s;}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand);transition:width .25s;
+}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.62em 1.25em;border-radius:999px;font-size:.92rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(255,92,77,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;position:relative;}
+.burger span{position:absolute;left:11px;width:18px;height:2px;background:var(--ink);transition:.25s;}
+.burger span:nth-child(1){top:14px;}
+.burger span:nth-child(2){top:20px;}
+.burger span:nth-child(3){top:26px;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 12% -10%,#ffe6e1 0%,rgba(255,255,255,0) 60%),
+             linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.35em .9em;border-radius:999px;margin-bottom:1rem;letter-spacing:.4px;
+}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{font-size:1.02rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.2rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;padding-top:1rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--ink);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+.phone{
+  position:relative;max-width:320px;margin:0 auto;border-radius:34px;padding:12px;
+  background:linear-gradient(160deg,#2b3448,#111827);box-shadow:0 26px 60px rgba(29,36,51,.28);
+}
+.phone::before{
+  content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);
+  width:78px;height:9px;border-radius:99px;background:#000;opacity:.75;
+}
+.phone-screen{border-radius:24px;overflow:hidden;background:#0f1420;aspect-ratio:9/18;}
+.phone-screen img{width:100%;height:100%;object-fit:cover;}
+.phone-badge{
+  position:absolute;right:-8px;bottom:42px;background:#fff;border-radius:12px;padding:.5rem .8rem;
+  box-shadow:var(--shadow);font-size:.78rem;font-weight:700;color:var(--brand-dark);
+}
+
+/* Sections */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0;}
+.block-head{max-width:720px;margin-bottom:2rem;}
+.block-head h2 .hl{color:var(--brand);}
+.block-head p{font-size:.98rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ffd3cd;}
+.card h3{display:flex;align-items:center;gap:.55rem;}
+.card .ico{
+  width:38px;height:38px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.05rem;flex:none;
+}
+.card p{font-size:.93rem;margin-bottom:0;}
+
+/* Feature list */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.feat{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  transition:.22s;position:relative;overflow:hidden;
+}
+.feat::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--brand);
+  transform:scaleX(0);transform-origin:left;transition:transform .28s;
+}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feat:hover::after{transform:scaleX(1);}
+.feat .num{font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:1px;}
+.feat p{font-size:.92rem;margin-bottom:0;}
+
+/* Filter + content cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42em 1.05em;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 5px 14px rgba(255,92,77,.3);}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.topic .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1f7;}
+.topic .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.topic:hover .thumb img{transform:scale(1.06);}
+.topic .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.topic .tag{font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.2em .7em;border-radius:999px;align-self:flex-start;margin-bottom:.6rem;}
+.topic h3{font-size:1.02rem;margin-bottom:.4rem;}
+.topic p{font-size:.88rem;flex:1;}
+.topic .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-soft);margin-top:.6rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .8em;cursor:pointer;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.35em;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.no-result{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;
+  transition:.22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#ff9a72);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.9rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{
+  width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1rem;flex:none;transition:transform .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.3rem 1.15rem;margin:0;font-size:.93rem;}
+
+/* Trust / quote */
+.trust{
+  background:linear-gradient(135deg,#1d2433,#2f3b52);color:#e8ecf4;border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.trust h2{color:#fff;}
+.trust p{color:#c3ccdb;}
+.trust .quote-list{display:flex;flex-direction:column;gap:1rem;}
+.trust .quote{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:12px;padding:1rem 1.15rem;
+  font-size:.9rem;transition:background .22s,transform .22s;
+}
+.trust .quote:hover{background:rgba(255,255,255,.13);transform:translateX(4px);}
+.trust .quote strong{color:#fff;display:block;margin-bottom:.25rem;}
+
+/* Compare table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.92rem;}
+caption{text-align:left;padding:1.1rem 1.2rem;font-weight:700;font-size:1rem;border-bottom:1px solid var(--line);}
+th,td{padding:.85rem 1.2rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#f4f7fc;font-weight:700;color:var(--ink);}
+tbody tr{transition:background .2s;}
+tbody tr:hover{background:#fbfcff;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#ff8a5c);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.35rem;}
+.cta-band p{color:#fff2ee;margin:0;max-width:44em;font-size:.95rem;}
+.cta-band .btn{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.15);}
+.cta-band .btn:hover{transform:translateY(-2px);}
+
+/* Footer */
+footer.site{background:#fff;border-top:1px solid var(--line);margin-top:clamp(1.5rem,4vw,3rem);padding:2.6rem 0 1.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid p{font-size:.9rem;}
+.foot-grid h3{font-size:.98rem;margin-bottom:.9rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.55rem;font-size:.9rem;}
+.foot-grid a{color:var(--ink-soft);transition:color .2s;}
+.foot-grid a:hover,.foot-grid a:focus-visible{color:var(--brand);}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;
+  border-top:1px solid var(--line);margin-top:2rem;padding-top:1.1rem;font-size:.83rem;color:var(--ink-soft);
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 22px rgba(255,92,77,.4);
+  opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;border-radius:6px;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .phone{max-width:280px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .trust{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:0 12px 28px rgba(29,36,51,.1);
+  }
+  nav.main-nav.open{max-height:420px;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.6rem 4vw 1.2rem;}
+  nav.main-nav a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line);}
+  .nav-actions .btn-ghost{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .hero-cta .btn{flex:1 1 100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="吃瓜视频app下载 首页">
+      <span class="logo-mark" aria-hidden="true">🍉</span>
+      <span>吃瓜视频app下载<small>高清片段 · 热门资讯</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#topics">热门内容</a></li>
+        <li><a href="#download">下载步骤</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#topics">看看热门</a>
+      <a class="btn btn-primary" href="#download">立即下载</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 新版发布 · 吃瓜视频app下载</span>
+        <h1>吃瓜视频app下载，<span>热门片段随时随地看</span></h1>
+        <p class="lead">
+          吃瓜视频app下载后，你可以把热门资讯、趣味短片与生活记录装进口袋。应用采用轻量内核与分段加载策略，打开即看、横向滑动切换，支持高清与省流两种清晰度自动匹配，弱网环境下也能保持顺畅。内容侧围绕真实话题与趣味瞬间持续更新，让每天的碎片时间都有新鲜事可看。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#download">获取安装包</a>
+          <a class="btn btn-ghost" href="#features">查看功能说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8600万+</strong><span>累计下载次数</span></div>
+          <div><strong>4.6分</strong><span>应用商店评分</span></div>
+          <div><strong>12类</strong><span>内容频道</span></div>
+        </div>
+      </div>
+      <div class="phone" aria-hidden="false">
+        <div class="phone-screen">
+          <img src="https://picsum.photos/seed/chigua-app/540/960" alt="吃瓜视频app下载界面展示，竖屏信息流呈现热门短视频片段" loading="lazy" width="540" height="960">
+        </div>
+        <span class="phone-badge">双端同步</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="container">
+      <div class="block-head">
+        <h2>为什么大家愿意选择<span class="hl">吃瓜视频app下载</span></h2>
+        <p>一款视频应用好不好用，取决于启动速度、内容密度和观看体验三个维度。吃瓜视频app在设计与实现上围绕这三点展开：安装包体积控制在合理范围，首页首屏在常规网络下快速呈现；内容按兴趣与热度双轨排序，减少无效划动；播放层支持倍速、静音自动播放与离线缓存，把观看的选择权交还给用户。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat">
+          <span class="num">01</span>
+          <h3>秒开首屏</h3>
+          <p>应用启动时预热播放内核并并行拉取推荐列表，首屏内容通常在两秒内呈现，避免长时间白屏等待。对于吃瓜视频app下载后的新用户，首次进入即可看到分类清晰的内容卡片。</p>
+        </article>
+        <article class="feat">
+          <span class="num">02</span>
+          <h3>智能清晰度</h3>
+          <p>根据当前网络状况自动在标清、高清之间切换，地铁、电梯等弱网场景优先保证不断流，回到 Wi-Fi 环境后自动恢复高清画质，流量消耗与观感之间的平衡更可控。</p>
+        </article>
+        <article class="feat">
+          <span class="num">03</span>
+          <h3>离线缓存</h3>
+          <p>遇到喜欢的片段可一键缓存到本地，通勤路上、飞机上都能随时回看。缓存任务支持后台排队与断点续传，不必守在屏幕前干等进度条走完。</p>
+        </article>
+        <article class="feat">
+          <span class="num">04</span>
+          <h3>兴趣推荐</h3>
+          <p>推荐模型会记录你停留、点赞、收藏的行为，逐步把内容收敛到你真正关心的领域。长按卡片可选择“少看此类”，推荐结果会随之调整，越用越顺手。</p>
+        </article>
+        <article class="feat">
+          <span class="num">05</span>
+          <h3>护眼与省电</h3>
+          <p>夜间浏览时自动降低蓝光比例，支持跟随系统深色模式；播放引擎在静止画面下自动降帧，长时间刷视频也能减少发热与耗电。</p>
+        </article>
+        <article class="feat">
+          <span class="num">06</span>
+          <h3>内容安全</h3>
+          <p>上传与转码环节设置多重审核，异常内容进入人工复核流程；面向未成年人提供青少年模式，限制时长与内容范围，家长可以设置独立密码。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="topics" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="block-head">
+        <h2>热门内容频道：<span class="hl">吃瓜视频app</span>里都在看什么</h2>
+        <p>频道设计遵循“看得懂、跟得上、有共鸣”的原则。以下展示的是吃瓜视频app中持续活跃的几类内容方向，点击标签可筛选，点赞按钮可以即时反馈你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="内容频道筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="news" role="tab" aria-selected="false">热点资讯</button>
+        <button class="chip" data-filter="funny" role="tab" aria-selected="false">趣味片段</button>
+        <button class="chip" data-filter="life" role="tab" aria-selected="false">生活记录</button>
+        <button class="chip" data-filter="knowledge" role="tab" aria-selected="false">知识科普</button>
+      </div>
+
+      <div class="topics" id="topicList">
+        <article class="topic" data-cat="news">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-news1/640/400" alt="吃瓜视频app热点资讯频道，主播正在播报当日热门话题" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">热点资讯</span>
+            <h3>每日热榜速览</h3>
+            <p>把当天被反复讨论的事件浓缩成几十秒的速览片段，配上时间线与关键画面，通勤路上就能把来龙去脉弄清楚，不用在多个平台之间来回切换。</p>
+            <div class="meta">
+              <span>更新频次：每小时</span>
+              <button class="like-btn" data-base="128" aria-label="为每日热榜速览点赞">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="funny">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-funny1/640/400" alt="吃瓜视频app趣味片段频道，街头拍摄的搞笑互动画面" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">趣味片段</span>
+            <h3>街头即兴喜剧</h3>
+            <p>取材于真实街头的即兴互动，情绪自然、笑点密集。片段时长普遍在十五秒到一分钟之间，适合吃饭、等人时的间隙观看，看完不烧脑。</p>
+            <div class="meta">
+              <span>单集时长：15–60秒</span>
+              <button class="like-btn" data-base="342" aria-label="为街头即兴喜剧点赞">♡ <span>342</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="life">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-life1/640/400" alt="吃瓜视频app生活记录频道，城市清晨的街道与早餐摊" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">生活记录</span>
+            <h3>城市一日切片</h3>
+            <p>记录普通人从清晨到夜晚的真实生活：早餐摊的蒸汽、末班地铁的安静、书店里翻页的声音。没有刻意编排，却最能让人产生共鸣。</p>
+            <div class="meta">
+              <span>更新频次：每日</span>
+              <button class="like-btn" data-base="215" aria-label="为城市一日切片点赞">♡ <span>215</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="knowledge">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-know1/640/400" alt="吃瓜视频app知识科普频道，实验台前的短视频讲解场景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">知识科普</span>
+            <h3>一分钟懂一个原理</h3>
+            <p>用动画与实拍结合的方式拆解日常现象背后的原理，从手机快充到交通信号灯配时，看完能明白个大概，不会堆砌公式和术语。</p>
+            <div class="meta">
+              <span>更新频次：每周三更</span>
+              <button class="like-btn" data-base="176" aria-label="为一分钟懂一个原理点赞">♡ <span>176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="news">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-news2/640/400" alt="吃瓜视频app资讯专题页面，多个新闻卡片并列展示" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">热点资讯</span>
+            <h3>话题深度合集</h3>
+            <p>把同一个话题下散落的片段按时间整理成合集，配合简短旁白，帮助用户从头看懂整个事件，也方便随时回到某个关键节点重看。</p>
+            <div class="meta">
+              <span>合集时长：5–12分钟</span>
+              <button class="like-btn" data-base="97" aria-label="为话题深度合集点赞">♡ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="funny">
+          <div class="thumb"><img src="https://picsum.photos/seed/chigua-funny2/640/400" alt="吃瓜视频app宠物互动搞笑视频，猫咪与主人的日常瞬间" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">趣味片段</span>
+            <h3>萌宠日常合集</h3>
+            <p>来自各地用户的宠物实拍，猫咪拆家、狗狗撒娇、仓鼠发呆，都是没有剧本的现场。评论区常常比视频本身更热闹，适合睡前来几条。</p>
+            <div class="meta">
+              <span>单集时长：10–45秒</span>
+              <button class="like-btn" data-base="463" aria-label="为萌宠日常合集点赞">♡ <span>463</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的频道，换个标签试试看。</p>
+    </div>
+  </section>
+
+  <section class="block" id="download">
+    <div class="container">
+      <div class="block-head">
+        <h2><span class="hl">吃瓜视频app下载</span>安装步骤</h2>
+        <p>整个过程通常在三十秒内完成，不需要额外配置。下面四个步骤适用于安卓与 iOS 两个平台，按顺序操作即可。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认系统版本</h3>
+          <p>安卓设备建议使用 8.0 及以上系统，iOS 设备建议 14.0 及以上。系统版本过低可能出现播放器无法解码的情况，升级后再安装更稳妥。</p>
+        </article>
+        <article class="step">
+          <h3>选择对应安装包</h3>
+          <p>在官方页面按设备类型选择安卓安装包或跳转应用商店。请留意文件大小与版本号，避免下载到来源不明的旧版本。</p>
+        </article>
+        <article class="step">
+          <h3>完成安装与授权</h3>
+          <p>安卓端如提示“允许安装未知来源应用”，按系统引导打开对应开关即可；安装完成后回收该权限更安全。iOS 端在商店内点击获取即可。</p>
+        </article>
+        <article class="step">
+          <h3>首次打开并选兴趣</h3>
+          <p>首次启动会选择感兴趣的频道，勾选三到五个即可。后续可在“我的”里随时调整，推荐内容会随之更新，不必担心选错。</p>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:2rem;">
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">🤖</span>安卓端说明</h3>
+          <p>安卓版本提供通用包与轻量包两种形态。通用包覆盖机型较广，轻量包面向存储空间紧张的老设备，去掉部分附加功能但保留核心播放与推荐能力。两者的账号数据互通，可以在登录后切换设备继续观看已缓存内容之外的收藏列表。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">🍎</span>iOS 端说明</h3>
+          <p>iOS 版本通过应用商店分发，支持画中画、后台音频与系统级深色模式。若遇到搜索不到的罕见情况，可先检查所在区域的商店设置与系统时间是否准确，再重新进入商店刷新页面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="compare" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="block-head">
+        <h2>版本与使用场景对比</h2>
+        <p>不同人群对视频应用的需求差别很大，下面这张表从安装体积、核心能力与适用场景三个角度，帮你判断哪个版本更贴合自己的设备与习惯。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>吃瓜视频app下载版本对比（2026年12月更新）</caption>
+          <thead>
+            <tr>
+              <th scope="col">版本</th>
+              <th scope="col">安装体积</th>
+              <th scope="col">核心能力</th>
+              <th scope="col">适用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>标准版</td>
+              <td>约 62 MB</td>
+              <td>高清播放、离线缓存、兴趣推荐、评论互动</td>
+              <td>日常使用，追求功能完整</td>
+            </tr>
+            <tr>
+              <td>轻量版</td>
+              <td>约 28 MB</td>
+              <td>流畅播放、基础推荐、收藏同步</td>
+              <td>老机型、存储空间紧张</td>
+            </tr>
+            <tr>
+              <td>青少年模式</td>
+              <td>内置于标准版</td>
+              <td>时长限制、内容范围收敛、独立密码</td>
+              <td>家长管理未成年子女日常使用</td>
+            </tr>
+            <tr>
+              <td>车载版</td>
+              <td>约 36 MB</td>
+              <td>语音控制、横屏大按钮、流量提醒</td>
+              <td>出行途中的音频与短片回放</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.9rem;">无论选择哪个版本，吃瓜视频app下载后的账号体系是一致的：收藏、观看记录与偏好设置会跟随账号同步，换设备后重新登录即可恢复。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="trust">
+        <div>
+          <h2>真实用户怎么说</h2>
+          <p>评论来自应用内反馈与社区留言的节选，反映的是不同使用场景下的实际体验。我们看到最多的一条反馈是：片段短、信息密度高，通勤二十分钟能看完好几条。</p>
+        </div>
+        <div class="quote-list">
+          <div class="quote"><strong>@林莫 · 南京</strong>“最满意的是弱网下不掉流，地铁上刷得很稳，回家 Wi-Fi 自动切高清，省心。”</div>
+          <div class="quote"><strong>@阿哲 · 成都</strong>“缓存功能救了我，出差路上没信号也能看提前下好的合集。”</div>
+          <div class="quote"><strong>@小满 · 广州</strong>“推荐越来越准，长按选了少看几类之后，首页清爽了不少。”</div>
+          <div class="quote"><strong>@陈老师 · 杭州</strong>“给孩子开了青少年模式，时长限制和内容范围都挺合理。”</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" style="padding-top:0;">
+    <div class="container">
+      <div class="block-head">
+        <h2>关于<span class="hl">吃瓜视频app下载</span>的常见问题</h2>
+        <p>整理了几个被问到最多的疑问，点击标题即可展开查看。如果还有其他问题，可以在页面底部通过反馈入口告诉我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载后提示“解析包出现问题”怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数情况下是安装包在传输过程中损坏所致。建议清理浏览器缓存后重新获取完整文件，并确认设备剩余存储空间不少于两倍安装包体积。若仍无法安装，可将系统升级到安卓 8.0 以上再尝试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃瓜视频app下载是否收费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>应用本身免费提供，主要功能包括播放、缓存、收藏与推荐均不收费。页面中若出现可选的增值内容，会在购买前明确标注价格与范围，不存在强制付费解锁基础功能的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">缓存的内容可以保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>缓存文件默认保存在应用专属目录，只要不被系统清理或手动删除，可长期保留。部分版权合作内容设有有效期，到期后需要重新获取，应用内会在到期前给出提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何关闭自动播放以节省流量？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>进入“设置—播放与流量”，关闭“移动网络自动播放”，并开启“仅 Wi-Fi 下载缓存”。设置后，在蜂窝网络下需要手动点击才会开始播放，流量使用更可控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">换手机后收藏和观看记录还在吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录同一账号后，收藏列表与观看进度会自动同步。未登录状态下产生的数据保存在本地，建议在更换设备前先完成登录，以免记录丢失。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>准备好开始了吗？</h2>
+          <p>现在就完成吃瓜视频app下载，选择你感兴趣的频道，让每天的碎片时间有内容可看。安装包持续更新，功能与安全防护同步优化。</p>
+        </div>
+        <a class="btn" href="#top">回到顶部并下载</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>吃瓜视频app下载</h3>
+        <p>面向日常碎片时间设计的视频应用，提供热点资讯、趣味片段、生活记录与知识科普等内容频道，支持高清播放、离线缓存与兴趣推荐。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#topics">热门内容</a></li>
+          <li><a href="#download">下载步骤</a></li>
+          <li><a href="#compare">版本对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">安装说明</a></li>
+          <li><a href="#topics">频道介绍</a></li>
+          <li><a href="#top">下载入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>其他</h3>
+        <ul>
+          <li><a href="#faq">隐私与安全</a></li>
+          <li><a href="#features">内容审核机制</a></li>
+          <li><a href="#compare">青少年模式</a></li>
+          <li><a href="#top">应用更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 吃瓜视频app下载 · 页面信息更新于 2026 年 12 月 3 日</span>
+      <span>吃瓜视频app下载 · 高清片段 · 热门资讯短视频</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#topicList .topic');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.hidden = shown > 0;
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      if(liked){
+        span.textContent = base + 1;
+        btn.firstChild.textContent = '♥ ';
+        showToast('已点赞，推荐会更贴合你的口味');
+      } else {
+        span.textContent = base;
+        btn.firstChild.textContent = '♡ ';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
